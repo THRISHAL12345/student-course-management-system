@@ -292,20 +292,6 @@ spring.mvc.view.suffix=.jsp
 - Check browser console for 404 errors
 - Clear browser cache
 
-## 🎓 Project Grading Criteria Coverage
-
-✅ **Entities and Relationships (10%)**: Properly defined Student and Course entities with Many-to-Many relationship
-
-✅ **CRUD Operations (30%)**: Complete Create, Read, and Update operations for both entities
-
-✅ **Spring Boot Components (30%)**: Proper use of Repository, Service, and Controller layers
-
-✅ **User Interface (10%)**: Professional JSP pages with CSS styling and intuitive design
-
-✅ **Testing and Validation (10%)**: Comprehensive unit tests and exception handling
-
-✅ **Documentation (10%)**: Detailed README with architecture, implementation, and usage instructions
-
 ## 📸 Screenshots
 
 Screenshots showing the application functionality should be included in the documentation:
@@ -320,34 +306,9 @@ Screenshots showing the application functionality should be included in the docu
 9. Success/Error messages
 10. H2 Database console
 
-## 🤝 Contributing
-
-This is an educational project. Feel free to:
-- Report bugs
-- Suggest improvements
-- Fork and enhance
-
 ## 📄 License
 
 This project is created for educational purposes.
 
-## 👨‍💻 Author
-
-Developed as a Spring Boot CRUD application project demonstrating:
-- Entity relationship design
-- Repository patterns
-- Service layer architecture
-- MVC pattern implementation
-- JSP view technology
-- Unit testing with JUnit and Mockito
-
-## 📞 Support
-
-For issues or questions:
-1. Check the troubleshooting section
-2. Review the code comments
-3. Examine the test cases for usage examples
-
 ---
 
-**Note**: This application uses an in-memory H2 database. All data will be lost when the application stops. For production use, configure a persistent database like MySQL or PostgreSQL.
